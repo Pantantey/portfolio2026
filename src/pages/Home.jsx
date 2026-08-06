@@ -31,7 +31,7 @@ function Home() {
   const finished = text.length === fullText.length
 
   return (
-    <div className="bg-slate-50 text-slate-900">
+    <div className="bg-slate-50 text-slate-900 overflow-x-hidden">
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 -z-10">
           <div className="absolute -top-24 left-1/2 h-72 w-72 -translate-x-1/2 rounded-full bg-emerald-300/20 blur-3xl" />
@@ -73,7 +73,7 @@ function Home() {
               </Button>
             </div>
 
-            <div className="grid max-w-xl grid-cols-2 sm:grid-cols-3 gap-4 pt-4">
+            <div className="grid w-full max-w-xl grid-cols-1 min-[480px]:grid-cols-2 sm:grid-cols-3 gap-4 pt-4">
               <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
                 <p className="text-sm lg:-ms-1 text-slate-500">Enfoque</p>
                 <p className="mt-1 lg:-ms-1 font-semibold">Web + automatización</p>
@@ -124,12 +124,12 @@ function Home() {
           <div className="relative">
             <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-emerald-400/20 via-white to-sky-400/20 blur-2xl" />
 
-            <div className="h-[660px] relative overflow-hidden rounded-[2rem] border border-white/60 bg-white/80 shadow-[0_20px_60px_rgba(15,23,42,0.12)] backdrop-blur flex flex-col items-center justify-center">
+            <div className="min-h-[560px] relative overflow-hidden rounded-[2rem] border border-white/60 bg-white/80 shadow-[0_20px_60px_rgba(15,23,42,0.12)] backdrop-blur flex flex-col items-center justify-center">
 
-              <div className="flex flex-col items-center overflow-hidden">
+              <div className="flex flex-col items-center">
                 {/* PERSONAJE */}
-                <div className="scale-70 sm:scale-80 px-30 sm:-mt-15 -mt-30">
-                  <div className="personaje">
+                <div className="flex justify-center scale-70 sm:scale-80">
+                  <div className="personaje" style={{ marginBottom: "0px" }}>
 
                     <div className="pelo"></div>
 

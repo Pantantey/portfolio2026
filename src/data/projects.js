@@ -1,5 +1,22 @@
 const projects = [
   {
+    id: "myRPGCharacter",
+    title: "My RPG Character",
+    description: `Este proyecto es una aplicación móvil desarrollada con React Native y Expo, diseñada para gestionar personajes de rol de forma sencilla y personalizada.
+La aplicación incluye una galería de personajes donde el usuario puede crear tantos como desee. Cada personaje tiene un nombre y una imagen, ambos modificables en cualquier momento.
+Cada personaje cuenta con atributos como nivel, vida, mana, experiencia y oro. Al subir de nivel, el personaje obtiene puntos para distribuir en sus estadísticas, y la vida y el mana regresan al máximo.
+En la ventana de estadísticas se pueden repartir los puntos disponibles obtenidos tras cada nivel. Dependiendo de la estadística que se aumente, puede incrementarse la vida, el mana o el tipo de daño de las habilidades del personaje.
+La ventana de habilidades muestra el nombre, descripción, daño y coste de mana de cada habilidad. El daño aumenta según los puntos otorgados a las estadísticas del tipo de habilidad correspondiente.
+Al usar una habilidad, el mana se resta automáticamente y la aplicación regresa a la ventana de inicio.
+    `,
+    link: "https://drive.google.com/drive/folders/1pty9HuGtfLzBL7VOkv2OMOAaj_iWQYyA?usp=sharing",
+    images: [
+      "/img/MyRPGCharacter1.jpg",
+      "/img/MyRPGCharacter2.jpg",
+      "/img/MyRPGCharacter3.jpg",
+      "/img/MyRPGCharacter4.jpg"
+    ]
+  },{
     id: "myLolRandomizer",
     title: "My Lol Randomizer",
     description: `Sitio web para obtener un campeón de League of leyends random para una o varias personas, además de información sobre el campeón e historias de los mismos sobre una temática en específico. 
@@ -8,7 +25,7 @@ Si te interesa saber cómo funciona algún campeon en específico sin tener que 
     link: "https://my-lol-randomizer.vercel.app/",
     images: [
       "/img/randomizer.png",
-      "/img/randomizer1.png",
+      "/img/randomizer1.png"
     ]
   },
   {
