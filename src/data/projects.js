@@ -6,7 +6,7 @@ const projects = [
     Incluye una base de datos de elementos del juego, herramientas interactivas y funcionalidades para importar y procesar información relacionada con las cuentas de los jugadores. 
     El proyecto combina desarrollo frontend, procesamiento de datos, integración de APIs/recursos externos y diseño de interfaces orientadas a la experiencia del usuario..
     `,
-    link: "genshin-info.site",
+    link: "https://genshin-info.site",
     images: [
       "/img/genshininfo1.png",
       "/img/genshininfo2.png",
