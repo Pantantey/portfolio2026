@@ -1,5 +1,20 @@
 const projects = [
   {
+    id: "genshin-info.site",
+    title: "Genshin-info.site",
+    description: `Plataforma web independiente para consultar y analizar información de Genshin Impact. 
+    Incluye una base de datos de elementos del juego, herramientas interactivas y funcionalidades para importar y procesar información relacionada con las cuentas de los jugadores. 
+    El proyecto combina desarrollo frontend, procesamiento de datos, integración de APIs/recursos externos y diseño de interfaces orientadas a la experiencia del usuario..
+    `,
+    link: "genshin-info.site",
+    images: [
+      "/img/genshininfo1.png",
+      "/img/genshininfo2.png",
+      "/img/genshininfo3.png",
+      "/img/genshininfo4.png"
+    ]
+  },
+  {
     id: "myRPGCharacter",
     title: "My RPG Character",
     description: `Este proyecto es una aplicación móvil desarrollada con React Native y Expo, diseñada para gestionar personajes de rol de forma sencilla y personalizada.
@@ -16,7 +31,8 @@ Al usar una habilidad, el mana se resta automáticamente y la aplicación regres
       "/img/MyRPGCharacter3.jpg",
       "/img/MyRPGCharacter4.jpg"
     ]
-  },{
+  },
+  {
     id: "myLolRandomizer",
     title: "My Lol Randomizer",
     description: `Sitio web para obtener un campeón de League of leyends random para una o varias personas, además de información sobre el campeón e historias de los mismos sobre una temática en específico. 
